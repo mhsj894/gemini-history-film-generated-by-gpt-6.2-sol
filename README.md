@@ -6,6 +6,7 @@
 
 ## 播放
 
+- **[在线交互播放](https://mhsj894.github.io/gemini-history-film-generated-by-gpt-6.2-sol/)** · 打开网页点击播放，无需下载
 - [高清成片](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/gemini-history.mp4)
 - [离线交互预览](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/gemini-history-preview.html)
 - [全片三节拍接触表](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/contact-sheet.png)
