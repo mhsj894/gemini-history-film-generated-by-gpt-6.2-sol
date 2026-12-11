@@ -6,10 +6,10 @@
 
 ## 播放
 
-- [高清成片](https://github.com/mhsj894/gemini-history-film/releases/download/v1.0.0/gemini-history.mp4)
-- [离线交互预览](https://github.com/mhsj894/gemini-history-film/releases/download/v1.0.0/gemini-history-preview.html)
-- [全片三节拍接触表](https://github.com/mhsj894/gemini-history-film/releases/download/v1.0.0/contact-sheet.png)
-- [渲染报告](https://github.com/mhsj894/gemini-history-film/releases/download/v1.0.0/gemini-history-render.json) · [像素哈希核验](https://github.com/mhsj894/gemini-history-film/releases/download/v1.0.0/frame-check.json)
+- [高清成片](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/gemini-history.mp4)
+- [离线交互预览](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/gemini-history-preview.html)
+- [全片三节拍接触表](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/contact-sheet.png)
+- [渲染报告](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/gemini-history-render.json) · [像素哈希核验](https://github.com/mhsj894/gemini-history-film-generated-by-gpt-6.2-sol/releases/download/v1.0.0/frame-check.json)
 - [逐幕制作简报](briefs/README.md)
 
 用 Chrome 或 Edge 直接打开离线 HTML。开发时可运行 `npm run server` 并打开 [本地交互预览](http://127.0.0.1:4173/)。底部可播放、暂停、拖动进度、逐帧查看或直接跳幕。首次播放会先合成配乐。空格控制播放，左右方向键逐帧查看。右侧可切换预览帧率。
