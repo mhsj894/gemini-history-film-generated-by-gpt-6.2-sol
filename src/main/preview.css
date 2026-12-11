@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei", "SimHei", "Segoe UI", sans-serif;
+  background: #0e1320;
+  color: #f3eadb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { max-width: 1536px; margin: 0 auto; padding: 22px 36px 26px; }
+.masthead { display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline; margin: 0 0 14px; }
+.masthead h1 { font-family: Georgia,"Microsoft YaHei",serif; letter-spacing: .024em; font-size: clamp(1.3rem,3vw,2.1rem); margin: 0; }
+.masthead p { color: #afbbce; margin: 0; }
+.player { overflow: hidden; background: #121a2a; border: 1px solid #3a475e; border-radius: 6px; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #e8e2ce; }
+.transport { display: grid; gap: 12px; padding: 12px 16px 16px; }
+#seek { width: 100%; margin: 0; accent-color: #edbe79; }
+.control-row,.buttons,.selectors { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.control-row { justify-content: space-between; row-gap: 12px; }
+button,select { font: inherit; color: #eaf1fc; background: #202b40; border: 1px solid #44526a; border-radius: 5px; padding: 7px 11px; min-height: 38px; }
+button { cursor: pointer; }
+button:hover,select:hover { border-color: #edbe79; }
+button:focus-visible,select:focus-visible,#seek:focus-visible { outline: 2px solid #ffe1a7; outline-offset: 3px; }
+.play { background: #efc281; color: #1e2533; font-weight: 700; border-color: #efc281; min-width: 86px; }
+.play:hover { background: #ffda9f; }
+.selectors label { color: #aebbd0; font-size: .85rem; }
+output { font-variant-numeric: tabular-nums; color: #bdc9db; font-size: .88rem; }
+#chapter { max-width: 18rem; }
+#message { margin: 0; color: #f2ca91; font-size: .9rem; }
+.visually-hidden { position: absolute; clip: rect(0,0,0,0); width: 1px; height: 1px; overflow: hidden; }
+.capture .shell { padding: 0; max-width: none; }
+.capture .masthead,.capture .transport { display: none; }
+.capture .player { border: 0; border-radius: 0; }
+.capture canvas { width: 1920px; height: 1080px; }
+@media (max-width: 720px) {
+  .shell { padding: 14px 8px; }
+  .transport { padding: 10px; }
+  .selectors label { display: none; }
+  #chapter { max-width: min(60vw,14.5rem); }
+}
